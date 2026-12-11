@@ -15,7 +15,11 @@ class DeliveryTriageTests(unittest.TestCase):
         self.assertEqual(decisions.loc["SF2001", "decision"], "Escalate to support")
         self.assertEqual(decisions.loc["SF2001", "failed_attempts"], 4)
         self.assertEqual(decisions.loc["SF1007", "decision"], "Retry tomorrow")
-        self.assertEqual(decisions.loc["SF2004", "latest_outcome"], "CUSTOMER_UNREACHABLE")
+        self.assertEqual(decisions.loc["SF1007", "hub"], "BLR-WHFD")
+        self.assertEqual(
+            decisions.loc["SF2004", "latest_outcome"], "CUSTOMER_UNREACHABLE"
+        )
+        self.assertEqual(decisions.loc["SF2004", "decision"], "Retry tomorrow")
         self.assertEqual(decisions.loc["SF1017", "decision"], "Escalate to support")
         self.assertEqual(decisions.loc["SF1017", "latest_outcome"], "DAMAGED")
         self.assertEqual(decisions.loc["SF1010", "decision"], "Return to seller")
