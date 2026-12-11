@@ -1,6 +1,6 @@
 # Assumptions
 
-- For SF2001 and SF1007, the first delivery attempt plus three retries is the maximum: their three logged failed attempts mean two retries have been used, so retry tomorrow; escalate to support after a fourth failed attempt.
+- For SF2001 and SF1007, the first delivery attempt plus three retries is the maximum: SF2001 has four logged failed attempts and has exhausted its retries, so escalate to support; SF1007 has three failed attempts, so retry tomorrow.
 - For SF2001 and SF1007, CUSTOMER_UNREACHABLE and ADDRESS_ISSUE are retryable until that limit is reached.
 - For SF1017, use the latest failed attempt to decide the current reason: its latest DAMAGED outcome goes to support despite its earlier REFUSED outcomes.
 - For SF1005 and SF1010, REFUSED goes back to the seller.
